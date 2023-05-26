@@ -1,8 +1,8 @@
 
 ## GlyTouCan
 
-For registering new glycans. The registration URL: [https://api.glytoucan.org/glycan/register](https://api.glytoucan.org/glycan/register)
-Documentation for the registration is [here.](https://api.glytoucan.org/swagger-ui.html#!/glycan-register-controller/registerUsingPOST)
+* For registering new glycans. The registration URL: [https://api.glytoucan.org/glycan/register](https://api.glytoucan.org/glycan/register)
+* Documentation for the registration is [here.](https://api.glytoucan.org/swagger-ui.html#!/glycan-register-controller/registerUsingPOST)
 We are using glygenarray.api@gmail.com account for registration and send WURCS sequence for the glycan.
 
 ## GlyCosmos
@@ -18,4 +18,5 @@ We are using glygenarray.api@gmail.com account for registration and send WURCS s
 
 ## GlycoNAVI
 
-- Retrieve accession number (GlyTouCan ID) for a glycan (with WURCS sequence): https://sparqlist.glyconavi.org/api/WURCS2GlyTouCan?WURCS=
+* Retrieve accession number (GlyTouCan ID) for a glycan (with WURCS sequence): https://sparqlist.glyconavi.org/api/WURCS2GlyTouCan?WURCS=
+* Documentation is [here.](https://sparqlist.glyconavi.org/WURCS2GlyTouCan)
