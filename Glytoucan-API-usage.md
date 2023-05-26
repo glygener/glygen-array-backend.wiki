@@ -1,4 +1,3 @@
-# GlyTouCan, GLyCosmos, GlycoNAVI API usage
 
 ## GlyTouCan
 
