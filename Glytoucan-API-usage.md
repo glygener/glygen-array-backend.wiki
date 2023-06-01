@@ -16,7 +16,8 @@
 * **Validation**
   * URL: https://api.glycosmos.org/wurcsframework/wurcsvalidator/1.0.1/
   * Documentation of the latest version is [here](https://api.glycosmos.org/wurcsframework/)
-  * We are using the initial release version. **Need to update to the latest!**
+  * We are using the initial release version.
+  * **Need to update to the latest!**
 * **Get Image**
    * URL: https://api.glycosmos.org/wurcs2image/latest/png/binary/ 
    * By appending the GlyTouCan ID to the URL. 
