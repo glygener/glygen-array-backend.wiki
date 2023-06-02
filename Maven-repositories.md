@@ -10,3 +10,10 @@ URL: https://glycoinfo.gitlab.io/wurcsframework
 
 Artifact:
 * ...
+
+
+## GLIC
+URL: https://github.com/glycoinfo/MavenRepository
+
+Artifact:
+* ...
