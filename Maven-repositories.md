@@ -8,7 +8,7 @@ Artifact:
 * `<groupId>glycoinfo</groupId>
      <artifactId>molecular</artifactId>
      <version>0.1.37</version>`
-* `****<groupId>grits</groupId>
+* `<groupId>grits</groupId>
 		    <artifactId>filter-om</artifactId>
 		    <version>1.19</version>`
 * `<groupId>grits</groupId>
