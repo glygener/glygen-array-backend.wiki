@@ -2,21 +2,12 @@
 URL: https://glygen.ccrc.uga.edu/repository/content/repositories/thirdparty
 
 Artifact:
-* `<groupId>org.eurocarbdb.glycanbuilder</groupId>
-<artifactId>glycanbuilder2</artifactId>
-     <version>1.12.0</version>`
-* `<groupId>glycoinfo</groupId>
-     <artifactId>molecular</artifactId>
-     <version>0.1.37</version>`
 * `<groupId>grits</groupId>
 		    <artifactId>filter-om</artifactId>
 		    <version>1.19</version>`
 * `<groupId>grits</groupId>
 		  <artifactId>glycanarray</artifactId>
 		  <version>1.45</version>`
-* `<groupId>resourcesdb</groupId>
-		  <artifactId>resourcesdb_interfaces</artifactId>
-		  <version>1</version>`
 * `<groupId>virtuoso</groupId>
 		  <artifactId>jdbc4</artifactId>
 		  <version>4.3</version>`
@@ -24,20 +15,36 @@ Artifact:
 		  <artifactId>rdf4j</artifactId>
 		  <version>3.7.6</version>`
 
-
-## GlycoInfo
-URL: https://glycoinfo.gitlab.io/wurcsframework
+## WURCSFramework Gitlab Maven
+URL: https://gitlab.com/api/v4/projects/17725126/packages/maven
 
 Artifact:
+
 * `<groupId>org.glycoinfo</groupId>
   <artifactId>wurcsframework</artifactId>
-  <version>1.0.1</version>`
+  <version>1.2.13</version>`
 
-## GLIC
-URL: https://github.com/glycoinfo/MavenRepository
+## Converter Gitlab Maven
+URL: https://gitlab.com/api/v4/projects/41883306/packages/maven
 
 Artifact:
 * `<groupId>org.glycoinfo.convert</groupId>
   <artifactId>glycanformatconverter</artifactId>
-  <version>2.8.2</version>`
+  <version>2.9.1</version>`
             
+
+## GlycoInfo
+URL: https://raw.githubusercontent.com/glycoinfo/MavenRepository/master/
+
+Artifact:
+* `<groupId>org.eurocarbdb.glycanbuilder</groupId>
+<artifactId>glycanbuilder2</artifactId>
+     <version>1.23.1</version>`
+* `<groupId>org.eurocarbdb</groupId>
+     <artifactId>MolecularFramework</artifactId>
+     <version>1.0.0</version>`
+* `<groupId>org.eurocarbdb</groupId>
+		  <artifactId>resourcesdb</artifactId>
+		  <version>1.0.0</version>`
+
+
