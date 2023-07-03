@@ -14,6 +14,12 @@ Artifact:
 * `<groupId>virtuoso</groupId>
 		  <artifactId>rdf4j</artifactId>
 		  <version>3.7.6</version>`
+* `<groupId>glycoinfo</groupId>
+     <artifactId>molecular</artifactId>
+     <version>0.1.37</version>`
+* `<groupId>resourcesdb</groupId>
+		  <artifactId>resourcesdb-interfaces</artifactId>
+		  <version>1</version>`
 
 ## WURCSFramework Gitlab Maven
 URL: https://gitlab.com/api/v4/projects/17725126/packages/maven
@@ -40,11 +46,6 @@ Artifact:
 * `<groupId>org.eurocarbdb.glycanbuilder</groupId>
 <artifactId>glycanbuilder2</artifactId>
      <version>1.23.1</version>`
-* `<groupId>org.eurocarbdb</groupId>
-     <artifactId>MolecularFramework</artifactId>
-     <version>1.0.0</version>`
-* `<groupId>org.eurocarbdb</groupId>
-		  <artifactId>resourcesdb</artifactId>
-		  <version>1.0.0</version>`
+
 
 
