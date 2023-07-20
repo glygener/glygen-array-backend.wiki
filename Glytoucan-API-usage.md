@@ -31,5 +31,11 @@
 ## Projects(Classes) that use one/more of these APIs
 
 * [GlytoucanUtil.java](https://github.com/glygener/glygen-array-backend/blob/main/glygen-array-app/src/main/java/org/glygen/array/util/GlytoucanUtil.java) in glygen-array-backend
+  * validateURL needs to be updated to use the latest version (1.0.1 -> 1.2.13)
+  * glycanURL needs to be updated to a valid URL (https://sparqlist.beta.glytoucan.org/sparqlist/gtc_wurcs_by_accession) after confirming if this is the latest API
 * [GlytoucanUtil.java](https://github.com/glygener/gws2xlsx/blob/main/src/main/java/org/glygen/gws2xlsx/util/GlytoucanUtil.java) in gws2xlsx
+  * validateURL needs to be updated to use the latest version (1.0.1 -> 1.2.13)
+  * glycanURL needs to be updated to a valid URL (https://sparqlist.beta.glytoucan.org/sparqlist/gtc_wurcs_by_accession) after confirming if this is the latest API
 * [GlyTouCanApiClient.java](https://github.com/ReneRanzinger/glytoucan.registry.client/blob/main/src/main/java/org/grits/toolbox/glytoucan/registry/client/ws/GlyTouCanApiClient.java) in glytoucan.registry.client
+  * GLYCAN_URL needs to be updated to a valid URL (https://sparqlist.beta.glytoucan.org/sparqlist/gtc_wurcs_by_accession) after confirming if this is the latest API
+  * GET_ACCESSION_FOR_WURCS_URL is using glycosmos.org instead of glyconavi API, needs to be updated
