@@ -27,3 +27,9 @@
 * **Retrieve accession number (GlyTouCan ID) for a glycan (with WURCS sequence)**
    * URL: https://sparqlist.glyconavi.org/api/WURCS2GlyTouCan?WURCS=
    * Documentation is [here](https://sparqlist.glyconavi.org/WURCS2GlyTouCan).
+
+## Projects(Classes) that use one/more of these APIs
+
+* [GlytoucanUtil.java](https://github.com/glygener/glygen-array-backend/blob/main/glygen-array-app/src/main/java/org/glygen/array/util/GlytoucanUtil.java) in glygen-array-backend
+* [GlytoucanUtil.java](https://github.com/glygener/gws2xlsx/blob/main/src/main/java/org/glygen/gws2xlsx/util/GlytoucanUtil.java) in gws2xlsx
+* [GlyTouCanApiClient.java](https://github.com/ReneRanzinger/glytoucan.registry.client/blob/main/src/main/java/org/grits/toolbox/glytoucan/registry/client/ws/GlyTouCanApiClient.java) in glytoucan.registry.client
