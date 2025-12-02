@@ -7,6 +7,16 @@
    * Authentication: `Basic <userId>:<apiKey>`
    * Payload: 
 `{ "sequence": <wurcs_sequence> }`
+   * Response:
+```
+{
+   "timestamp" : <timestamp>,
+   "status" : <status>,
+   "error" : <error>,
+   "message" : <glytoucan_id or hash>,
+   "path" : <path>
+}
+```
    * Documentation for the registration is [here.](https://api.glytoucan.org/swagger-ui.html#!/glycan-register-controller/registerUsingPOST)
    * We are using glygenarray.api@gmail.com account for registration and send WURCS sequence for the glycan.
 
