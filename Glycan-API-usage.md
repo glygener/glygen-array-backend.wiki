@@ -4,7 +4,7 @@
 ### For registering new glycans
    * URL: [https://api.glytoucan.org/glycan/register](https://api.glytoucan.org/glycan/register)
    * Method: POST
-   * Authentication: `Basic <userId>:<apiKey>`
+   * Authentication: `Authorization: Basic <userId>:<apiKey>` see application.yml file for these variables
    * Payload: 
 `{ "sequence": <wurcs_sequence> }`
    * Response:
