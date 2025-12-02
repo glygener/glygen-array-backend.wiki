@@ -95,6 +95,7 @@
 ```
 ## GlycoNAVI
 ### Retrieve accession number (GlyTouCan ID) for a glycan (with WURCS sequence)
+   * This is a fall back API if GlyCosmos API fails
    * URL: https://sparqlist.glyconavi.org/api/WURCS2GlyTouCan?WURCS=
    * Method: GET
    * Documentation is [here](https://sparqlist.glyconavi.org/WURCS2GlyTouCan).
