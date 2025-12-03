@@ -7,10 +7,15 @@ flowchart TD
         AA
         noteAA[<a href="https://github.com/glygener/glygen-array-backend/wiki/Glycan-API-usage#retrieve-accession-number-glytoucan-id-for-a-glycan-with-wurcs-sequence-1">See details</a>]
     end
-    
+
+    subgraph subC [" "]
+        C
+       noteC[<a href="https://github.com/glycoinfo/GlycanFormatConverter.git">org.glycoinfo.WURCSFramework.io.GlycoCT.WURCSExporterGlycoCT</a><br><a href="https://gitlab.com/glycoinfo/glycompconverter.git">org.glycoinfo.GlycanCompositionConverter.utils.CompositionUtils</a>]
+    end
+
     subgraph subV [" "]
         V
-        noteV[<a href="https://github.com/glygener/glygen-array-backend/wiki/Glycan-API-usage#validation">See details</a>]
+        noteV[<a href="https://gitlab.com/glycoinfo/wurcsframework.git">org.glycoinfo.WURCSFramework.util.validation.WURCSValidator</a>]
     end
     
     subgraph subG [" "]
@@ -23,8 +28,8 @@ flowchart TD
         noteR[<a href="https://github.com/glygener/glygen-array-backend/wiki/Glycan-API-usage#for-registering-new-glycans">See details</a>]
     end
     
-    class subAA,subV,subG,subR sub
-    class noteAA,noteV,noteG,noteR note
+    class subAA,subC,subV,subG,subR sub
+    class noteAA,noteC,noteV,noteG,noteR note
 
 
     A(["Add Glycan"])
