@@ -7,7 +7,7 @@
 ## Protein history (to get entry version for the given sequence version)
 * URL: `https://rest.uniprot.org/unisave/<uniprot_id>`
 * Method: GET
-* Response is JSON with a list of versions with "sequenceVersion" to match the given version and "entryVersion" to retrieve the sequence using the [following](https://github.com/glygener/glygen-array-backend/wiki/Uniprot-API-Usage#protein-sequence-by-version)
+* Response is JSON with a list of versions with "sequenceVersion" to match the given version and "entryVersion" to retrieve the sequence using "protein sequence by version" described below
 * Documentation is [here](https://www.ebi.ac.uk/uniprot/unisave/app/#/help/help.html#RESTful-webservice)
 
 ## Protein Sequence by version
