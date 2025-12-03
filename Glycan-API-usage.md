@@ -108,9 +108,18 @@
 }]
 ```
 
+## Web Service(s) that use one/more of these APIs
+
+* GlyTableMaker 
+  * api/data/addglycan. ([see](https://github.com/glygener/glygen-array-backend/wiki/Glycan-Registration-Workflow)) 
+  * api/data/addglycanfromlist ([see](https://github.com/glygener/glygen-array-backend/wiki/Glycan-Registration-Workflow)) 
+  * api/data/addglycanfromfile ([see](https://github.com/glygener/glygen-array-backend/wiki/Glycan-Registration-Workflow)) 
+  * api/util/getcartoon (uses [retrieveGlycan](https://github.com/glygener/glygen-array-backend/wiki/Glycan-API-usage#retrieve-glycan-with-the-given-accession-number-glytoucan-id) as necessary)
+
 ## Projects(Classes) that use one/more of these APIs
 
-* [GlytoucanUtil.java](https://github.com/glyspace/glyTableMaker-backend/blob/main/src/main/java/org/glygen/tablemaker/util/GlytoucanUtil.java) in Tablemaker
+* [GlytoucanUtil.java](https://github.com/glyspace/glyTableMaker-backend/blob/main/src/main/java/org/glygen/tablemaker/util/GlytoucanUtil.java) in GlyTableMaker
+* [Scheduled task](https://github.com/glyspace/glyTableMaker-backend/blob/main/src/main/java/org/glygen/tablemaker/service/ScheduledTasksService.java) in GlyTableMaker to see if the glycans submitted to GlyTouCan has been registered and assigned a GlyTouCan accession number
   
 * [GlytoucanUtil.java](https://github.com/glygener/glygen-array-backend/blob/main/glygen-array-app/src/main/java/org/glygen/array/util/GlytoucanUtil.java) in glygen-array-backend
   * validateURL needs to be updated to use the latest version (1.0.1 -> 1.2.13)
