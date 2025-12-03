@@ -16,3 +16,12 @@
 * Method: GET
 * Response: FASTA sequence
 * Documentation is [here](https://www.uniprot.org/api-documentation/uniprotkb)
+
+## Projects
+
+* GlyTableMaker
+   * [UniprotUtil](https://github.com/glyspace/glyTableMaker-backend/blob/main/src/main/java/org/glygen/tablemaker/util/UniProtUtil.java)
+   * Web Services:
+       * api/util/getproteinfromuniprot/{uniprotid}
+       * api/data/addglycoproteinfromfile
+       * api/data/addglycoprotein
